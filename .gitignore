@@ -6,3 +6,5 @@ desktop.ini
 expire.log
 resp.json
 changed.txt
+public/data/activity_logs.json
+public/data/admin/activity_logs.json

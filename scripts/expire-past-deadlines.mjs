@@ -269,12 +269,13 @@ const abs = (rel) => path.join(ROOT, rel);
 const readText = (rel) => readFileSync(abs(rel), "utf8");
 const eolOf = (raw) => (raw.includes("\r\n") ? "\r\n" : "\n");
 
-/** Serialize exactly like the data repo's exporter: 1-space JSON, same EOL and
- *  same trailing-newline convention as the file it replaces. */
+/** Serialize in the repo's compact (single-line) style, preserving the
+ *  file's trailing-newline convention. A single-line file that merely ends
+ *  with a newline must stay compact — testing `raw.includes("\n")` would
+ *  wrongly pretty-print every file that ends in a newline. */
 function serializeLike(obj, raw) {
-  const eol = eolOf(raw);
-  const trailing = /\r?\n$/.test(raw) ? eol : "";
-  return JSON.stringify(obj, null, 1).replace(/\n/g, eol) + trailing;
+  const trailing = /\r?\n$/.test(raw) ? eolOf(raw) : "";
+  return JSON.stringify(obj) + trailing;
 }
 
 /** Write only when the bytes actually change. Returns true when written. */
