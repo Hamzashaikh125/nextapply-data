@@ -1,0 +1,1 @@
+Fill affiliate_url in CONFIG after each program approves you, re-run the builder, commit the ZIP contents and deploy. Boxes are idempotent and carry a commission disclosure.

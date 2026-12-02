@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "enabled": true,
+  "disclosure": "Partner link: NextApply may earn a commission if you sign up through these links, at no extra cost to you. This never affects our listings, rankings or verification.",
+  "programs": {
+    "expatrio": {
+      "name": "Expatrio",
+      "signup_url": "https://www.expatrio.com/ambassador-program",
+      "affiliate_url": "",
+      "fallback_url": "https://www.expatrio.com/blocked-account",
+      "label": "Open a German blocked account (Expatrio)"
+    },
+    "fintiba": {
+      "name": "Fintiba",
+      "signup_url": "https://www.fintiba.com/",
+      "affiliate_url": "",
+      "fallback_url": "https://www.fintiba.com/blocked-account-germany",
+      "label": "Compare Fintiba blocked accounts"
+    },
+    "mpower": {
+      "name": "MPOWER Financing",
+      "signup_url": "https://www.mpowerfinancing.com/become-a-partner",
+      "affiliate_url": "",
+      "fallback_url": "https://www.mpowerfinancing.com/",
+      "label": "No-cosigner loans for US/Canada (MPOWER)"
+    },
+    "prodigy": {
+      "name": "Prodigy Finance",
+      "signup_url": "https://prodigyfinance.com/referral-landing-page/",
+      "affiliate_url": "",
+      "fallback_url": "https://prodigyfinance.com/",
+      "label": "No-cosigner loans for UK/Europe (Prodigy)"
+    },
+    "magoosh": {
+      "name": "Magoosh",
+      "signup_url": "https://magoosh.com/partner-with-us/",
+      "affiliate_url": "",
+      "fallback_url": "https://magoosh.com/",
+      "label": "IELTS/TOEFL prep with Magoosh"
+    },
+    "safetywing": {
+      "name": "SafetyWing",
+      "signup_url": "https://safetywing.com/ambassador",
+      "affiliate_url": "",
+      "fallback_url": "https://safetywing.com/",
+      "label": "Nomad health insurance (SafetyWing)"
+    },
+    "airalo": {
+      "name": "Airalo",
+      "signup_url": "https://partners.airalo.com/solutions/affiliates",
+      "affiliate_url": "",
+      "fallback_url": "https://www.airalo.com/",
+      "label": "Get an Airalo eSIM before you fly"
+    },
+    "wise": {
+      "name": "Wise",
+      "signup_url": "https://wise.com/gb/affiliate-program/",
+      "affiliate_url": "",
+      "fallback_url": "https://wise.com/",
+      "label": "Transfer tuition money cheaply (Wise)"
+    }
+  }
+}
