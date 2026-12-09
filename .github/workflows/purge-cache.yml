@@ -192,7 +192,19 @@ jobs:
               for p in batch:
                   if p.startswith(OPP) and p.endswith('.json'):
                       out.append(p[len(OPP):-5])
-              return out
+              # Any article change must also refresh the weekly-cached /articles
+              # hub. The webhook revalidates "/{slug}", so "articles" maps to
+              # the hub (and /checklist/articles, which is harmless).
+              article_paths = (
+                  'public/data/articles.json',
+                  'public/data/articles/index.json',
+              )
+              if any(
+                  p in article_paths or p.startswith('public/data/articles/')
+                  for p in batch
+              ):
+                  out.append('articles')
+              return list(dict.fromkeys(out))
 
           fails = []
           batches = (len(paths) + CHUNK - 1) // CHUNK
